@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html, body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Prevent horizontal scrolling */
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure the main app container takes full height */
+.App {
+  height: 100vh;
+  overflow-x: hidden;
+}
+@theme {
+  --color-custom-blue: #0097B2;
+}
